@@ -131,10 +131,11 @@ nav{
     background:linear-gradient(
     135deg,
     var(--primary),
-    var(--accent)
+    var(--accent),
     );
 
     color:var(--text);
+    color: #000;
     border:none;
     padding:16px 28px;
     border-radius:16px;
