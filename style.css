@@ -343,6 +343,13 @@ textarea{
     align-items:center;  
 }
 
+.inline-block {
+    display: inline-block;
+}
+
+italic {
+    font-style: italic;
+}
 
 /* ---------- MOBILE ---------- */
 
