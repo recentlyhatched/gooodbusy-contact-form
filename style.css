@@ -36,6 +36,9 @@ nav{
     color: black; /* Or var(--text) if that evaluates to black */
     font-weight: 500;
 }
+.simple-link, .simple-link:visited {
+    color: black;
+}
 
 .primary-btn,
 .secondary-btn {
