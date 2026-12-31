@@ -47,41 +47,14 @@
             <div class="form-header center">
                 <h1>Send a Message</h1>
                 <p>
-                    To ask any question of goood busy, click this <a class="simple-link" href='https://form.typeform.com/to/fk6qqLxC'>Design { in code } Award</a> link and fill in the form
+                    To ask any question of goood busy, fill in the <a class="simple-link" href='https://form.typeform.com/to/fk6qqLxC'>Design { in code } Award</a> form
                 </p>
                 <p>
-                    Wanna guest judge? Fill in the same form link <a class="simple-link" href='https://form.typeform.com/to/fk6qqLxC'>Design { in code } Award</a>
+                    Wanna guest judge? Fill in the same <a class="simple-link" href='https://form.typeform.com/to/fk6qqLxC'>Design { in code } Award</a> form 
                 </p> 
             </div>
             <main>
-                <!-- USE METHOD="POST" -->
-                <form id="queryForm">
-
-                    <div class="form-group">
-                        <label>Your Name</label>
-                        <input type="text" id="name" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Email Address</label>
-                        <input type="email" id="email" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Subject</label>
-                        <input type="text" id="subject" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label>Your Message</label>
-                        <textarea id="message" required></textarea>
-                    </div>
-
-                    <button class="primary-btn centered-btn"type="submit">
-                        Send Message
-                    </button>
-
-                </form>
+                <div data-tf-live="01MB5S9RTYEBE7XM59M99X82Z2"></div><script src="//embed.typeform.com/next/embed.js"></script>
             </main>
         </div>
         <div id="status"></div>
@@ -91,51 +64,5 @@
                 </div>
             </footer>
         </div>
-
-<script>
-emailjs.init({
-    publicKey: "YOUR_PUBLIC_KEY"
-});
-
-document.getElementById("queryForm")
-.addEventListener("submit", function(e){
-
-    e.preventDefault();
-
-    const params = {
-        from_name: document.getElementById("name").value,
-        from_email: document.getElementById("email").value,
-        subject: document.getElementById("subject").value,
-        message: document.getElementById("message").value,
-        to_email: "gooodbusy@gmail.com"
-    };
-
-    document.getElementById("status").innerHTML =
-        "Sending your message...";
-
-    emailjs.send(
-        "YOUR_SERVICE_ID",
-        "YOUR_TEMPLATE_ID",
-        params
-    )
-    .then(function(){
-
-        document.getElementById("status").innerHTML =
-            "💜 Thank you! Your message has been sent.";
-
-        document.getElementById("queryForm").reset();
-
-    })
-    .catch(function(error){
-
-        document.getElementById("status").innerHTML =
-            "Sorry, something went wrong. Please try again.";
-
-        console.error(error);
-    });
-
-});
-</script>
-
 </body>
 </html>
